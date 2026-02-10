@@ -1,5 +1,3 @@
-## Massimo ERP Frontend – Project Assessment
-
 Scope: `massimo_erp_next` (Next.js 15 App Router frontend)
 
 ---
